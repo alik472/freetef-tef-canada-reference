@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: "FreeTEF TEF Canada Reference"
+  structure:
+    - type: space
+      key: freetef-docs
+      title: Documentation
+      path: docs
+      default: true
+      content:
+        directory: ./
